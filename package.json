@@ -1,0 +1,8 @@
+{
+  "name": "mmm-git-compliments-sync",
+  "version": "1.0.0",
+  "description": "MagicMirror module that checks a Git repository daily for a compliments file, backs up the existing file, and replaces it when changed.",
+  "main": "MMM-GitComplimentsSync.js",
+  "author": "Generated for Chris",
+  "license": "MIT"
+}
